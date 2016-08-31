@@ -8,4 +8,4 @@ Thanks to the following groups for support:
 
 [gmm_logo]: media/GenMyModel-black-253x47.png
 [gmm_logo2]: media/GenMyModel-black-253x47.png =200x200
-[invitae_logo]: media/Invitae-logo-horizontal-400x.png
+[invitae_logo]: media/Invitae-logo-horizontal.png
