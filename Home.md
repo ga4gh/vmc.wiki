@@ -16,7 +16,7 @@ The mission of the Variation Modelling Collaboration is to enabling the effectiv
 * Shawn Rynearson, University of Utah, UCGD
 
 
-Public-access documents:
+# Public-access documents:
 
 * [GitHub repo](https://github.com/ga4gh/vmc)
 * [Google Drive folder](https://drive.google.com/open?id=0B99SOpL3XAMwTWR4WU9XN1VKV2M)
