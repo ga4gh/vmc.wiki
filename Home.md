@@ -1,6 +1,6 @@
 The mission of the Variation Modelling Collaboration is to enabling the effective and reliable transmission of sequence variants by harmonizing concepts and terminology and by developing specifications for the exchange of these data.
 
-Current participants include:
+# Current participants include:
 
 * Gil Alterovitz, Harvard Medical School/Boston Children’s Hospital, FHIR Genomics
 * Larry Babb, Sunquest, ClinGen
