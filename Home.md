@@ -7,12 +7,12 @@ Current participants include:
 * Karen Eilbeck, University of Utah
 * Gaston Fiore, Boston Children’s Hospital, FHIR Genomics
 * Bob Freimuth, Mayo Clinic, ClinGen, HL7/FHIR
-* Reece Hart, Invitae, GA4GH; cell: 415-830-6699
+* Reece Hart, Invitae, GA4GH
 * Sarah Hunt, Ensembl
-* Brett Johnson, BCH, GA4GH, HL7/FHIR 978 500-1891
+* Brett Johnson, BCH, GA4GH, HL7/FHIR
 * David Kreda, Harvard Medical School, FHIR Genomics
 * Jennifer Lee, NCBI, ClinVar
-* Peter Robinson, Jackson Laboratory, HPO; cell 860 990 3130
+* Peter Robinson, Jackson Laboratory, HPO
 * Shawn Rynearson, University of Utah, UCGD
 
 
