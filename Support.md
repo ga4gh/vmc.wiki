@@ -2,7 +2,7 @@ Thanks to the following groups for support:
 
 * <a href="https://invitae.com/">![invitae_logo][invitae_logo]</a>
 
-* <a href="https://genmymodel.com/">![gmm_logo][gmm_logo =200x]</a>
+* <a href="https://genmymodel.com/">![gmm_logo][gmm_logo =200x200]</a>
 
 * <a href="https://genmymodel.com/">![gmm_logo][gmm_logo]</a>
 
