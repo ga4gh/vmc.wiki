@@ -1,6 +1,11 @@
+<img width="300px" align="right" src="media/flower.png">
+
+
 # Mission
 
-The mission of the Variation Modelling Collaboration is to enable organizations to reliably share information associated with variation in biological sequences.
+The mission of the Variation Modelling Collaboration is to enable
+organizations to reliably share information associated with variation
+in biological sequences.
 
 # Current participants include:
 
