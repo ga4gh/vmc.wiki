@@ -1,5 +1,4 @@
-<img width="300px" align="right" src="media/flower.png">
-
+<img width="300px" align="right" src="https://github.com/ga4gh/vmc/wiki/media/flower.png">
 
 # Mission
 
